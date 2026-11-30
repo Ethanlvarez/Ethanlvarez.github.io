@@ -1,0 +1,56 @@
+body {
+  background: #000;
+  color: white;
+  padding: 25px;
+  font-family: Inter, sans-serif;
+  height: 100vh;
+}
+
+main {
+  height: 80%;
+}
+
+header, footer {
+  height: 10%;
+}
+
+header {
+  text-align: center;
+}
+
+table {
+  margin-bottom: 40px;
+  border-radius: 10px;
+  padding: 10px;
+  width: 300px;
+  height: 150px;
+  border-collapse: collapse;
+}
+
+.container {
+  border: 5px solid white;
+}
+
+.submitbutton {
+  background-color: black;
+  color: white;
+}
+
+.submitbutton:hover {
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  transition-property: background-color, color;
+  transition-duration: 1s;
+}
+
+#contact {
+  background-color: white;
+}
+
+@media only screen and (max-width: 430px) {
+  #navititle {
+    color: skyblue;
+    padding: 20px 0px;
+  }
+}
