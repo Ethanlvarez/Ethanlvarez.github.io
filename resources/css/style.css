@@ -1,5 +1,5 @@
 body {
-  background: #000;
+  background: #333;
   color: white;
   padding: 25px;
   font-family: Inter, sans-serif;
@@ -32,14 +32,14 @@ table {
 }
 
 .submitbutton {
-  background-color: black;
+  background-color: #333;
   color: white;
 }
 
 .submitbutton:hover {
   cursor: pointer;
   background-color: white;
-  color: black;
+  color: #333;
   transition-property: background-color, color;
   transition-duration: 1s;
 }
