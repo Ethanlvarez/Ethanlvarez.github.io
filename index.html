@@ -9,8 +9,8 @@
   </head>
   <body>
     <header>
-      <h1>About Me</h1>
-      <h2>Hello, my name is Ethan! I like to play video games and play with my pets. </h2>
+      <h1>Ethan Alvarez's Portfolio</h1>
+      <h3>Hello, my name is Ethan! Welcome to my portfolio. </h3>
     </header>
     <main>
       <section>
@@ -20,6 +20,11 @@
           <li><a href="https://github.com/Ethanlvarez/Time-Management">Time Management Project</a></li>
         </nav>
       </section>
+      <section>
+        <h2>About Me</h2>
+          <p id='aboutMe'>Lorem ipsum dolor sit amet consectetur adipiscing elit aute commodo. In laboris aut omnis quis mollitia. Sit ipsum lorem est corrupti aliquip esse id in eu ut. Sit et nihil optio elit consequatur molestias. Dolorem quo duis assumenda consectetur quas voluptatum blanditiis excepteur.</p>
+      </section>
+
       <section>
         <div id="skilltable">
           <h2>Skill Table</h2>
@@ -34,11 +39,11 @@
           <tbody>
             <tr>
               <td class='container'>HTML</td>
-              <td class='container'>Beginner</td>
+              <td class='container'>Advanced</td>
             </tr>
             <tr>
               <td class='container'>CSS</td>
-              <td class='container'>Beginner</td>
+              <td class='container'>Advanced</td>
             </tr>
               <td class='container'>Javascript</td>
               <td class='container'>Beginner</td>
@@ -49,12 +54,19 @@
           </tfoot>
         </table>
       </section>
+      <section>
+        <div class="gallery" style="display: flex; overflow-x: auto; gap: 10px; scroll-behavior: smooth;">
+          <img src="resources/images/Screenshot 2026-12-03 133214.png" alt="Image 1" width="600" height="300">
+          <img src="resources/images/Screenshot 2026-12-03 133355.png" alt="Image 2" width="600" height="300">
+          <img src="resources/images/Screenshot 2026-12-03 133438.png" alt="Image 3" width="600" height="300">
+        </div>
+        <button id="prevBtn">Prev</button>
+        <button id="nextBtn">Next</button>
+      </section>
     </main>
     <footer>
-      <h2>Want to Contact me?</h2>
-        <h3>Enter your Email so I know you're contacting me from here:</h3>
-        <input type="text" id="contact">
-        <input class='submitbutton' type='submit'>
+      <h3>Contact me at ethanrocky112@gmail.com</h3>
     </footer>
   </body>
 </html>
+<script src='./resources/scripts/script.js' defer></script>

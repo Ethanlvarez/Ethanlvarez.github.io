@@ -48,6 +48,14 @@ table {
   background-color: white;
 }
 
+#aboutMe {
+  width: 400px;
+}
+
+h2 {
+  color: bisque;
+}
+
 @media only screen and (max-width: 430px) {
   #navititle {
     color: skyblue;
